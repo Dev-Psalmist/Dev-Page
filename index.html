@@ -306,12 +306,13 @@ function ogConceptWordmarkCard(){
   var svg='<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000"><defs><linearGradient id="ogc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4d08a"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#a87936"/></linearGradient><radialGradient id="ogbg" cx="50%" cy="42%" r="78%"><stop stop-color="#4a351d"/><stop offset=".55" stop-color="#17130e"/><stop offset="1" stop-color="#050708"/></radialGradient><pattern id="ogpattern" width="390" height="176" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)"><text x="0" y="112" fill="#f5d69e" fill-opacity=".13" font-family="Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-2">OGConcept</text></pattern><filter id="ogglow"><feGaussianBlur stdDeviation="22"/></filter></defs><rect width="800" height="1000" fill="url(#ogbg)"/><rect width="800" height="1000" fill="url(#ogpattern)"/><rect x="30" y="30" width="740" height="940" rx="78" fill="#fff" fill-opacity=".035" stroke="#f4d08a" stroke-opacity=".55" stroke-width="3"/><path d="M70 250H730M70 750H730" stroke="#f4d08a" stroke-opacity=".22" stroke-width="2"/><text x="400" y="515" text-anchor="middle" fill="#f4d08a" fill-opacity=".22" font-family="Arial,sans-serif" font-size="126" font-weight="900" letter-spacing="-7" filter="url(#ogglow)">OGConcept</text><text x="400" y="515" text-anchor="middle" fill="url(#ogc)" font-family="Arial,sans-serif" font-size="116" font-weight="900" letter-spacing="-6" textLength="680" lengthAdjust="spacingAndGlyphs">OGConcept</text><text x="400" y="570" text-anchor="middle" fill="#fff" fill-opacity=".76" font-family="Arial,sans-serif" font-size="19" letter-spacing="8">CREATIVE ADVERTISING</text><path d="M250 620H550" stroke="url(#ogc)" stroke-width="4" stroke-linecap="round"/></svg>';
   return 'data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);
 }
-items[5].src=ogConceptWordmarkCard();
-items[6].src=brandLogoCard('OG STORES','ogs','#ff6b2c','WHERE WEARS BECOME FITS');
-items[7].src=brandLogoCard('3D WEARS STORE','wears','#22d3ee','IMMERSIVE FASHION');
-items[8].src=brandLogoCard('GABSON STUDIO','gabson','#00e676','CREATIVE DIGITAL STUDIO');
-items[9].src=brandLogoCard('SYDNEY’S CONSULTING','sydney','#60a5fa','CONSULTING & SERVICES');
-items[10].src="https://fusion-web-teal.vercel.app/brand/fusion-logo-crop.jpg";
+items[5].src=brandLogoCard('NOVU-ANNIME','novu','#ff5a1f','AI-ASSISTED ANIMATION');
+items[6].src=ogConceptWordmarkCard();
+items[7].src=brandLogoCard('OG STORES','ogs','#ff6b2c','WHERE WEARS BECOME FITS');
+items[8].src=brandLogoCard('3D WEARS STORE','wears','#22d3ee','IMMERSIVE FASHION');
+items[9].src=brandLogoCard('GABSON STUDIO','gabson','#00e676','CREATIVE DIGITAL STUDIO');
+items[10].src=brandLogoCard('SYDNEY’S CONSULTING','sydney','#60a5fa','CONSULTING & SERVICES');
+items[11].src="https://fusion-web-teal.vercel.app/brand/fusion-logo-crop.jpg";
 items.forEach(function(it,i){if(!it.src)it.src=cover(it.title,it.hue,i)});
 var pl=document.getElementById("plist");
 items.forEach(function(it){var d=document.createElement("div");d.className="proj";d.innerHTML="<h3></h3><p></p><span></span>";d.children[0].textContent=it.title;d.children[1].textContent=it.desc;if(it.href){var a=document.createElement("a");a.href=it.href;a.textContent="Visit";d.children[2].appendChild(a)}else if(it.soon){var a=document.createElement("a");a.href="#";a.textContent="Preview";a.addEventListener("click",function(e){e.preventDefault();say(it.title)});d.children[2].appendChild(a)}pl.appendChild(d)});
