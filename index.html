@@ -311,7 +311,7 @@ items[6].src=ogConceptWordmarkCard();
 items[7].src=brandLogoCard('OG STORES','ogs','#ff6b2c','WHERE WEARS BECOME FITS');
 items[8].src=brandLogoCard('3D WEARS STORE','wears','#22d3ee','IMMERSIVE FASHION');
 items[9].src=brandLogoCard('GABSON STUDIO','gabson','#00e676','CREATIVE DIGITAL STUDIO');
-items[10].src=brandLogoCard('SYDNEY’S CONSULTING','sydney','#60a5fa','CONSULTING & SERVICES');
+items[10].src="https://media.base44.com/images/public/user_6b05ede4444a63279ef926d6/da55af015cd0f5688128280afddf7435_sydneyLogo.jpg";
 items[11].src="https://fusion-web-teal.vercel.app/brand/fusion-logo-crop.jpg";
 items.forEach(function(it,i){if(!it.src)it.src=cover(it.title,it.hue,i)});
 var pl=document.getElementById("plist");
@@ -322,7 +322,7 @@ var stage=document.getElementById("fan"),n=items.length,c=(n-1)/2,W=cfg.cardWidt
 var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 var cards=items.map(function(it,i){
 var el=document.createElement(it.href?"a":"div");el.className="card";if(it.href){el.href=it.href;el.target="_blank";el.rel="noopener"}else{el.setAttribute("role","img");el.tabIndex=0}
-el.setAttribute("aria-label",it.alt);if(it.soon){el.setAttribute("role","button");el.tabIndex=0;el.addEventListener("click",function(){say(it.title)});el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();say(it.title)}})}var im=document.createElement("img");im.src=it.src;im.alt="";im.draggable=false;el.appendChild(im);stage.appendChild(el);
+el.setAttribute("aria-label",it.alt);if(it.soon){el.setAttribute("role","button");el.tabIndex=0;el.addEventListener("click",function(){say(it.title)});el.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();say(it.title)}})}var im=document.createElement("img");im.src=it.src;im.alt="";im.draggable=false;if(i===10){im.style.objectFit="contain";im.style.padding="34px";im.style.boxSizing="border-box";im.style.background="#f7f2ea";}el.appendChild(im);stage.appendChild(el);
 el.addEventListener("focus",function(){focusIdx=i;hov=i;kick()});
 el.addEventListener("blur",function(){focusIdx=-1;if(!pointerIn)hov=-1;kick()});
 el.addEventListener("keydown",function(e){var j=-1;if(e.key==="ArrowRight")j=Math.min(n-1,i+1);else if(e.key==="ArrowLeft")j=Math.max(0,i-1);else if(e.key==="Home")j=0;else if(e.key==="End")j=n-1;if(j>=0){e.preventDefault();cards[j].el.focus()}});
