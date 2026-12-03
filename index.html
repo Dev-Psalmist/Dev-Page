@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Ogah Samson (Dev-Psalm) – Software developer</title>
-<meta name="description" content="Ogah Samson (Dev-Psalm) builds useful web products, backend systems, AI-assisted tools, 3D commerce and distinctive brand experiences.">
+<meta name="description" content="Ogah Samson (Dev-Psalm) engineers applied AI, data workflows, backend systems and useful software products.">
 <meta property="og:title" content="Ogah Samson (Dev-Psalm) – Software developer">
-<meta property="og:description" content="Explore live sports, online chess, AI tools, 3D fashion commerce, food ordering and brand-led digital experiences.">
+<meta property="og:description" content="Explore applied AI systems, sentiment analysis, intelligent ticket workflows, data engineering and selected software products.">
 <meta name="theme-color" content="#050708">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;700&family=Instrument+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -119,10 +119,10 @@ footer{padding:80px 0 48px;color:var(--muted)}
 </head>
 <body>
 <div class="wrap">
-<nav aria-label="Main"><b>Ogah Samson</b><div><a href="#about">About</a><a href="#work">Work</a><a href="#fan">More Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<nav aria-label="Main"><b>Ogah Samson</b><div><a href="#about">About</a><a href="#ai-work">AI & Data</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
 <header class="hero">
-<h1>I build web apps people use every day.</h1>
-<p class="lead">I’m a software developer who designs, builds and ships fast, reliable products, from live sports data to everyday tools.</p>
+<h1>I engineer AI-powered systems and useful software.</h1>
+<p class="lead">I build applied AI and data products — from sentiment intelligence to automated support workflows — with a focus on model integration, reliable APIs, evaluation and practical performance.</p>
 <div class="btns"><a class="btn main" href="#work">See my work</a><a class="btn" href="#contact">Get in touch</a></div>
 </header>
 <div class="fan" id="fan" role="group" aria-label="Selected projects"></div>
@@ -134,11 +134,81 @@ footer{padding:80px 0 48px;color:var(--muted)}
 <div>
 <p>I’m Ogah Samson, also known as Dev-Psalm, a software developer who builds web apps from first idea to launch. I care about products that load fast, look sharp and work the way people expect.</p>
 <p>I'm Ogah Samson, also known as Dev-Psalm. I build digital products across web development, backend systems, AI-assisted workflows and interactive brand experiences. I enjoy taking a rough brief, working through the details and turning it into something people can actually use.</p>
-<p>My projects range from live football data and online chess to a 3D fashion storefront, food ordering, campus support tools and advertising-led brand websites. I work across the interface and the systems behind it, choosing the tools that suit the job rather than forcing every project into one stack.</p>
+<p>My work centres on applied AI, data processing and backend engineering. I have integrated Google Gemini, Groq and OpenRouter into working applications for sentiment analysis, ticket categorisation and duplicate detection, alongside the APIs and data workflows that make those features useful.</p>
+<p>I also build full-stack products, including live sports data, online chess and commerce experiences. I care about the engineering behind the interface: input quality, model cost, latency, validation and maintainable systems.</p>
 <p>I'm open to thoughtful collaborations, freelance projects and full-time opportunities.</p>
 <div class="stats"><div><b>26</b><span>Public GitHub repositories</span></div><div><b>6+</b><span>Core technologies and tools</span></div></div>
 </div>
 </div>
+</section>
+
+
+<style>
+.ai-work-intro{max-width:760px;color:var(--muted);margin:-8px 0 30px}
+.ai-cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.ai-case{border:1px solid var(--line);border-radius:18px;padding:24px;background:linear-gradient(145deg,rgba(255,255,255,.055),rgba(255,255,255,.015))}
+.ai-case .eyebrow{color:var(--accent);font-size:.78rem;letter-spacing:.13em;text-transform:uppercase;font-weight:700}
+.ai-case h3{font-size:1.45rem;margin:10px 0}
+.ai-case>p{color:var(--muted);margin:0 0 18px}
+.ai-case h4{font:700 .95rem "Familjen Grotesk",sans-serif;margin:18px 0 6px}
+.ai-case ul{margin:0;padding-left:19px;color:var(--muted)}
+.ai-case li{margin:5px 0}
+.ai-note{font-size:.88rem;color:var(--muted);margin:18px 0 0}
+</style>
+<section id="ai-work">
+<h2>Applied AI & data engineering</h2>
+<p class="ai-work-intro">Two production-oriented projects where the core work is not just presenting an AI feature, but connecting model output to dependable application workflows.</p>
+<div class="ai-cases">
+<article class="ai-case">
+<span class="eyebrow">Case study 01 · NLP / LLM integration</span>
+<h3>VibeCheck AI</h3>
+<p>Turns unstructured festival feedback into sentiment signals and organiser-facing insights. The engineering challenge is making model-assisted analysis useful across a collection of reviews, not simply generating a one-off response.</p>
+<h4>System design</h4>
+<ul>
+<li>Python application workflow with Google Gemini integration for review sentiment analysis.</li>
+<li>Normalises incoming feedback before analysis and organises model results for reporting and comparison.</li>
+<li>Separates model-generated interpretation from the reporting layer so results can be reviewed in context.</li>
+</ul>
+<h4>Token use & latency considerations</h4>
+<ul>
+<li>Token cost is driven by review text and prompt context; keep prompts task-focused and avoid resending unrelated report history.</li>
+<li>Bound the amount of review text included in each model request and process larger collections in manageable batches.</li>
+<li>Measure request duration separately from parsing and report generation; cache completed analysis where the source data has not changed.</li>
+</ul>
+<h4>Evaluation methodology</h4>
+<ul>
+<li>Build a human-labelled sample of positive, negative and neutral reviews.</li>
+<li>Compare model labels against the reference set using per-class precision, recall and F1, then inspect ambiguous examples.</li>
+<li>Track end-to-end latency and token consumption per review batch before changing prompts or model settings.</li>
+</ul>
+<a href="https://festival-p4vy.onrender.com/" target="_blank" rel="noopener">View VibeCheck AI →</a>
+</article>
+<article class="ai-case">
+<span class="eyebrow">Case study 02 · Intelligent workflow automation</span>
+<h3>CampusFlow</h3>
+<p>Applies AI to campus support requests, helping route tickets to the right category and department, estimate priority and identify likely duplicates before staff handle them.</p>
+<h4>System design</h4>
+<ul>
+<li>Connects AI-assisted classification to a ticket workflow rather than treating model output as the final action.</li>
+<li>Uses ticket text as the relevant context for category, priority and department suggestions.</li>
+<li>Combines duplicate detection with normal ticket records so staff can review potential matches.</li>
+</ul>
+<h4>Token use & latency considerations</h4>
+<ul>
+<li>Send only the ticket fields needed for classification; avoid including full user histories or unrelated ticket content in every prompt.</li>
+<li>Keep classification outputs constrained to the fields the workflow consumes, reducing unnecessary response tokens and parsing work.</li>
+<li>Use lightweight pre-checks for obvious duplicates before invoking an LLM, reserving model calls for uncertain cases.</li>
+</ul>
+<h4>Evaluation methodology</h4>
+<ul>
+<li>Evaluate category and department predictions against a manually labelled ticket set.</li>
+<li>Measure duplicate detection with precision and recall, paying particular attention to false positives that could hide valid requests.</li>
+<li>Record p50/p95 response latency and token use per ticket, then compare changes against a fixed test set.</li>
+</ul>
+<a href="https://cli-ticket-campus-flow-pvbjghpji-me-ca5c.vercel.app/" target="_blank" rel="noopener">View CampusFlow →</a>
+</article>
+</div>
+<p class="ai-note">Engineering transparency: the public projects do not currently publish verified token totals, latency percentiles or benchmark scores. The case studies describe the measurement approach rather than inventing performance figures.</p>
 </section>
 
 <section class="feat" id="featured">
@@ -327,8 +397,8 @@ var items=[
 {title:"LiveScore by Cheke",alt:"LiveScore by Cheke logo: an emerald shield with a globe and pulse line",href:"https://livescore-by-cheke.vercel.app/",hue:150,desc:"Live scores, fixtures, leagues, teams, news and highlights, with favourites and sign-in."},
 {title:"Chef Mane",alt:"Chef Mane logo: grilled chicken and fish on a slate plate",href:"https://chefmane.vercel.app/",hue:25,desc:"Website for a fire-forward kitchen in Lagos: signature grilled fish, smokey jollof and burgers, a full menu, photo gallery, table booking and WhatsApp ordering."},
 {title:"ChessPlay",alt:"ChessPlay logo: a glass chess knight with a lime slash",href:"https://chessplay-sand.vercel.app/",hue:240,desc:"Online chess game: play against the Stockfish engine at your chosen difficulty, create an account and track your rating, wins and playing stats."},
-{title:"VibeCheck AI",alt:"VibeCheck AI. Festival intelligence. Turning feedback into foresight.",href:"https://festival-p4vy.onrender.com/",hue:280,desc:"Festival feedback intelligence: imports attendee reviews, runs AI sentiment analysis, and surfaces reports, festival comparisons and recommendations."},
-{title:"CampusFlow",alt:"CampusFlow logo",href:"https://cli-ticket-campus-flow-pvbjghpji-me-ca5c.vercel.app/?utm_source=chatgpt.com",hue:200,desc:"Campus support and ticket management app. Students report issues, AI suggests the category, priority and department and flags duplicate tickets, and staff track everything on a live dashboard."},
+{title:"VibeCheck AI",alt:"VibeCheck AI. Festival intelligence. Turning feedback into foresight.",href:"https://festival-p4vy.onrender.com/",hue:280,desc:"Applied NLP workflow for festival feedback: model-assisted sentiment classification, review aggregation and structured insight for organisers."},
+{title:"CampusFlow",alt:"CampusFlow logo",href:"https://cli-ticket-campus-flow-pvbjghpji-me-ca5c.vercel.app/?utm_source=chatgpt.com",hue:200,desc:"AI-assisted helpdesk workflow combining ticket classification, priority and department suggestions, duplicate detection and a structured support API."},
 {title:"Novu-Annime",alt:"Novu-Annime custom animation brand artwork",href:"https://novu-annime-nn66gb5ga-me-ca5c.vercel.app/",hue:345,desc:"AI-assisted animation experience focused on bringing character concepts and creative scenes to life."},
 {title:"OG Concepts",alt:"OG Concepts custom advertising brand artwork",href:"https://robot-animation-h7wcx7biu-me-ca5c.vercel.app/",hue:42,desc:"High-definition animated advertising experience created to showcase the OG Concepts brand and its products."},
 {title:"OG Stores",alt:"OG Stores custom fashion brand artwork",href:"https://animation-kcnm1by79-me-ca5c.vercel.app/",hue:325,desc:"Fashion-focused brand experience built around the idea where wears become fits, showcasing clothing and footwear."},
